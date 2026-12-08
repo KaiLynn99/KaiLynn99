@@ -336,12 +336,14 @@
 #### 📈 学習実績（2026年12月7日時点）
 
 <p align="center">
-  <img width="332" height="240" alt="image" src="https://github.com/user-attachments/assets/6b1bb23f-8e1c-45b7-aa3c-c56bf1a81647" />
-  &nbsp;&nbsp;
-  <img width="260" alt="paiza Cランク取得" src="https://github.com/user-attachments/assets/6af66259-a7d3-4764-9765-a4fbbfd4e1a1" />
+  <img height="170" alt="paiza学習実績" src="https://github.com/user-attachments/assets/6b1bb23f-8e1c-45b7-aa3c-c56bf1a81647" />
+  &nbsp;&nbsp;&nbsp;
+  <img height="170" alt="paiza Cランク取得" src="https://github.com/user-attachments/assets/6af66259-a7d3-4764-9765-a4fbbfd4e1a1" />
 </p>
 
-**Cランク取得 ｜ 368問に挑戦 ｜ 2,412回実行 ｜ 136回受講**
+<p align="center">
+  <b>Cランク取得 ｜ 368問に挑戦 ｜ 2,412回実行 ｜ 136回受講</b>
+</p>
 
 現在は、基礎知識の復習と問題演習を通じて、**Bランクの取得**を目指しています。
 
