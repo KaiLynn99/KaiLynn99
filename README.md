@@ -342,34 +342,17 @@
 
 | 受講回数 | 挑戦した問題数 | コード実行回数 |
 |---:|---:|---:|
-| 194回 | **645問** | 3,178回 |
+| 197回 | 661問 | 3,249回 |
 
-集計日：2026年12月29日
+集計日：2026年12月30日
 
 <p align="center">
   <img height="200" alt="paizaスキル状況" src="https://github.com/user-attachments/assets/c988fa12-36e3-4803-9841-868066a38c78" />
   &nbsp;&nbsp;&nbsp;
-  <img height="200" alt="paiza学習ログ" src="https://github.com/user-attachments/assets/9dad7fa7-e4ff-46fd-ad98-1e898281feb8" />
+  <img height="200" alt="paiza学習ログ" src="https://github.com/user-attachments/assets/e989c3b8-0a9a-4d65-a7f9-ac9b5674b77b" />
 </p>
 
 現在はプログラミングのBランク取得とSQLのスキル向上を目指し、継続的に演習に取り組んでいます。
-
-<details>
-<summary>過去の学習実績を見る</summary>
-
-| 集計日 | 挑戦した問題数 | コード実行回数 | 受講回数 |
-|---|---:|---:|---:|
-| 2026年12月7日 | 368問 | 2,412回 | 136回 |
-| 2026年12月17日 | 392問 | 2,454回 | 136回 |
-| 2026年12月29日 | 645問 | 3,178回 | 194回 |
-
-<p align="center">
-  <img height="170" alt="paiza学習実績" src="https://github.com/user-attachments/assets/6b1bb23f-8e1c-45b7-aa3c-c56bf1a81647" />
-  &nbsp;&nbsp;&nbsp;
-  <img height="170" alt="paiza Cランク取得" src="https://github.com/user-attachments/assets/6af66259-a7d3-4764-9765-a4fbbfd4e1a1" />
-</p>
-
-</details>
 
 <br>
 
@@ -377,7 +360,7 @@
 
 paizaの「新・SQL入門編」で、研修で学んだSQLを基礎から復習しています。
 
-2026年12月29日までに、以下のドリルを計**253問**完了しました。
+2026年12月30日までに、以下のドリルを計**269問**完了しました。
 
 | 学習内容 | 完了した問題数 |
 |---|---:|
@@ -388,9 +371,10 @@ paizaの「新・SQL入門編」で、研修で学んだSQLを基礎から復習
 | データ操作・テーブル作成・データ型 | 51問 |
 | 制約（PRIMARY KEY・FOREIGN KEYなど） | 12問 |
 | 日付・時刻の処理 | 18問 |
-| **合計** | **253問** |
+| サブクエリ | 16問 |
+| **合計** | **269問** |
 
-※ 学習実績は2026年12月29日時点です。
+※ 学習実績は2026年12月30日時点です。
 
 <br>
 
